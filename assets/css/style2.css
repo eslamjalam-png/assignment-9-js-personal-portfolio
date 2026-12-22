@@ -1,0 +1,194 @@
+@font-face {
+    font-family: "woff2";
+    src: url(../webfonts/fa-v4compatibility.woff2);
+}
+#home.page.fw-Bold{
+    font-weight: bold;
+}
+#home.page.fw-Bolder{
+    font-weight: 800;
+}
+#home.page.fw-lighter{
+    font-weight: lighter;
+}
+.co-black{
+    color: black;
+}
+.d-none{
+    display: none;
+}
+    nav .navbar-sm{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.Bg-white{
+    background-color:#fff ;
+}
+nav .navbar-sm .hum{
+    font-size: 25px;
+    display: none;
+    cursor: pointer;
+}
+nav .title{
+    display: flex;
+}
+nav .nav-links{
+    display: flex;
+}
+.right-1{
+    right: 56%;
+}
+.color-sun{
+    color: #f2ff00;
+}
+@media screen and (max-width: 1023px) {
+    nav .navbar-sm{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav .navbar-sm .hum{
+    display: block;
+}
+nav .title{
+    display: flex;
+    flex-direction: column;
+}
+nav .nav-links{
+    width: 100%;
+    flex-direction: column;
+    position: absolute;
+    right: 100%;
+}
+
+nav .nav-links.activ{
+    display: none;
+}
+
+}
+aside .syst{
+    margin-right: 318px;
+}
+.sid{
+    position: fixed;
+    background-color: #0f172b;
+    width: 20rem;
+    height: 46.6875rem;
+    z-index: 999;
+}
+.sid .head{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:  30px 15px;
+    border-bottom: 1px solid rgba(240, 248, 255, 0.138);
+}
+.sid .head .text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+.sid .head .fa-circle-xmark{
+    cursor: pointer;
+    font-size: 25px;
+}
+.p-sid{
+    margin: 20px;
+    color: rgba(240, 248, 255, 0.422);
+}
+.p-sid::before{
+    content: "A";
+    margin-left: 2px;
+}
+.alex , .Tajawal , .Cairo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid rgba(255, 255, 255, 0.442);
+    margin: 15px 20px;
+    border-radius: 15px;
+}
+.text-alex ,.text-Tajawal , .text-Cairo{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 15px 10px;
+}
+.h3-bold{
+    font-size: 25px;
+    font-weight: 800;
+    color: rgba(240, 248, 255, 0.925);
+}
+.p-bold{
+    font-size: 15px;
+    font-weight: 400;
+    color: rgba(240, 248, 255, 0.364);
+
+}
+.fa-circle-check{
+    margin-left: 20px;
+    font-size: 20px;
+}
+
+
+#testimonials-carousel{
+    position: relative;
+    transition: all 1s;
+
+}
+.left-1{
+    transition: all 1s;
+    left: 34%;
+}
+
+
+.left-2{
+    transition: all 1s;
+    left: 67%;
+}
+.left-3{
+    transition: all 1s;
+    left: 100%;
+}
+.p-sid-color::before{
+    content: "";
+}
+.color-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 46px);
+    gap: 18px;
+    margin: 15px 20px;
+    padding-bottom: 20px;
+    justify-content: center;
+}
+.color-btn{
+    width: 46px;
+    height: 46px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    border: 3px solid transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    justify-self: center;
+    align-self: center;
+    padding: 0;
+    line-height: 0;
+}
+.color-btn[data-theme="blue"]{ background-color: #3b82f6; }
+.color-btn[data-theme="green"]{ background-color: #22c55e; }
+.color-btn[data-theme="red"]{ background-color: #f43f5e; }
+.color-btn[data-theme="purple"]{ background-color: #8b5cf6; }
+.color-btn[data-theme="orange"]{ background-color: #f97316; }
+.color-btn[data-theme="pink"]{ background-color: #ec4899; }
+.color-btn.active{
+    border-color: #fff;
+    box-shadow: 0 0 0 4px rgba(255,255,255,0.25);
+    transform: scale(1.12);
+}
